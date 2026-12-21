@@ -1,0 +1,43 @@
+{
+    "key": "western_friday_sale",
+    "name": "Western Friday Sale",
+    "year": 2026,
+    "from": "2026-11-27 12:00:00",
+    "to": "2026-11-29 12:00:00",
+    "beta_from": "2026-11-27 09:00:00",
+    "beta_to": "2026-11-29 09:00:00",
+    "items": [
+        54223000, 54224000, 54225000, 51795000, 51796000, 51797000, 51310000, 51311000, 51312000, 53432000, 53433000,
+        53434000, 51998000, 51997000, 51141000, 51140000, 51139000, 53977000, 53978000, 53979000, 40235000, 50368000,
+        50128000, 51744000
+    ],
+    "sets": [
+        "western_friday_2024_clothes_set",
+        "western_friday_2024_animal_set",
+        "western_friday_2024_weapon_set",
+        "western_friday_horse_set",
+        "western_friday_weapon_set",
+        "black_friday_set",
+        "sale_june_2023_clothes",
+        "sale_june_2023_animal",
+        "sale_june_2023_weapon",
+        "firefighter_set_1",
+        "firefighter_set_2",
+        "chef_set_1",
+        "chef_set_2",
+        "soccer_2024_clothes",
+        "soccer_2024_animal",
+        "soccer_2024_weapon",
+        "oktoberfest_2026_set_5",
+        "oktoberfest_2026_set_8",
+        "oktoberfest_2026_set_11",
+        "oktoberfest_2025_set_5",
+        "easter_2026_set_11",
+        "easter_2026_set_8",
+        "easter_2025_set_8",
+        "easter_2025_set_5",
+        "easter_2023_set5",
+        "oktoberfest_2024_set_11"
+    ],
+    "forum_url": "https://forum.beta.the-west.net/index.php?threads/western-friday-sale-2026.5819/"
+}
