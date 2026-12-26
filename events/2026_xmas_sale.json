@@ -2,6 +2,7 @@
     "key": "xmas_sale",
     "name": "Gift Hunt & Holiday Sale",
     "year": 2026,
+    "quests": [345],
     "from": "2026-12-16 12:00:00",
     "to": "2027-01-07 12:00:00",
     "beta_from": "2026-12-01 12:00:00",
